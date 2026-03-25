@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Crop Prediction</title>
+
+
+
+<style>
+
+
+
+
+
+
+
+
+body {
+    min-height: 100vh;              /* full screen height */
+    display: flex;
+    justify-content: center;         /* horizontal center */
+    align-items: center;             /* vertical center */
+    font-family: sans-serif;
+    background-color: #f2f2f2;
+    padding: 20px;                   /* mobile padding */
+    box-sizing: border-box;
+}
+
+
+button:hover {
+    background-color: blue;
+    
+}
+h1{
+    margin-bottom: 70%;
+    margin-left: 25%;
+    color: brown;
+}
+form{
+    text-align: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    max-width: 400px;                /* max form width */
+    width: 100%;                      /* responsive width */
+    overflow: auto;                  /* scroll if content exceeds 
+    */
+   margin-bottom: 40%;
+   margin-right: 30%;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>!!!Crop Prediction Model!!</h1>
+
+<form action="/predict" method="post">
+
+<input type="text" name="N" style="border-radius:10px;width: 200px; padding: 5px; border: 1px solid black;" placeholder="Nitrogen"><br>
+<input type="text" name="P" style="border-radius:10px;margin-top: 10px ;width: 200px; padding: 5px; border: 1px solid black;" placeholder="Phosphorus"><br>
+<input type="text" name="K" style="border-radius:10px;margin-top: 10px ;width: 200px; padding: 5px; border: 1px solid black;" placeholder="Potassium"><br>
+<input type="text" name="temp"  style="border-radius:10px;margin-top: 10px ;width: 200px; padding: 5px; border: 1px solid black;"placeholder="Temperature"><br>
+<input type="text" name="humidity" style="border-radius:10px;margin-top: 10px ;width: 200px; padding: 5px; border: 1px solid black;" placeholder="Humidity"><br>
+<input type="text" name="ph"  style="border-radius:10px;margin-top: 10px ;width: 200px; padding: 5px; border: 1px solid black;"placeholder="pH"><br>
+<input type="text" name="rainfall" style="border-radius:10px;margin-top: 10px ;width: 200px; padding: 5px; border: 1px solid black;" placeholder="Rainfall"><br><br>
+
+<button type="submit">Predict</button>
+
+        <h2>Predicted Crop:{{ prediction_text }}</h2>
+    
+
+</form>
+
+
+</body>
+</html>
