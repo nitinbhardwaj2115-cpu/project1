@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+         background: radial-gradient(circle at 20% 30%, #ff00cc, transparent),
+              radial-gradient(circle at 80% 70%, #00dbde, transparent),
+              #0f2027;
+    }
+    
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+   
+}
+h1{
+    margin: 0;
+    color: white;
+}
+h3{
+    margin: 10px 0 30px 0;
+    color: white;
+}
+.boxes{
+   display: flex;
+   gap: 30px;
+   flex-wrap: wrap;
+   justify-content: center;
+   color: white;
+}
+.box{
+  width: 220px;
+  height: 280px;
+  padding: 20px;
+  border-radius: 20px;
+
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255,255,255,0.2);
+
+  box-shadow: 
+    10px 10px 20px rgba(0,0,0,0.5),
+    -5px -5px 15px rgba(255,255,255,0.05);
+
+  transition: 0.3s;
+}
+.box:hover{
+    transform: translateY(-10px) scale(1.03);
+}
+.profile{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: black;
+    margin-bottom: 20px;
+    box-shadow: 
+    0 0 20px rgba(0,0,0,0.5),
+    0 0 30px rgba(79,172,254,0.4);  /* glow effect */
+    border: 3px solid rgba(255,255,255,0.3);
+}
+.profile img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;   /* 👈 try this */
+}
+.profile:hover{
+    transform: translateY(+10px) scale(1.1);
+}
+.btn{
+    background-color:  #28a745;;
+    color: white;
+    padding: 10px;
+   border-radius: 10%;
+   margin-left: 13px;
+}
+.container{
+    display: flex;
+    gap: 5px;
+    padding: 30px;
+}
+.linkedin{
+    display: flex;
+    gap: 5px;
+    padding: 30px;
+}
+.but{
+    background-color: #28a745;
+    color: white;
+    padding: 10px;
+   border-radius: 10%;
+   margin-left: 13px;
+}
+</style>
+<body>
+    <div class="profile">
+       <img src="img.jpg.jpg" alt="">
+    </div>
+    <div class="main">
+        <h1>Hi, I am NITIN BHARDWAJ</h1>
+        <h3>Currently studying in AMU first year</h3>
+        <div class="boxes">
+            <div class="box">
+                <h2>About</h2>
+                <p>I am learning frontend</p>
+                <p>data science enthusist</p>
+                <p>I love coding</p>
+                <p>building project</p>
+            </div>
+            <div class="box">
+                <h2>Skills</h2>
+                <p>HTML</p>
+                <p>pandas</p>
+                <p>numpy</p>
+                <p>python</p>
+                <p>machine learning</p>
+            </div>
+            <div class="box">
+                <h2>Projects</h2>
+                <p>portfolio website</p>
+                <p>data analysis</p>
+                <p>crop prediction model</p>
+                <p>heart disease prediction</p>
+                <p>mini models</p>
+                <p>more coming</p>
+            </div>
+        </div>
+    </div>
+
+   <div class="container">
+    <h1>visit My Github profile</h1>
+    <a href="https://github.com/nitinbhardwaj2115-cpu" class="btn" target="_blank">
+    Go to GitHub
+</a>
+   </div>
+   <div class="linkedin">
+    <h1>visit my linked in profile</h1>
+    <a href="https://www.linkedin.com/in/nitin-bhardwaj-53793a3ba/" class="but" target=""_blank>
+        go to linkedin
+    </a>
+
+   </div>
+    
+</body>
+</html>
